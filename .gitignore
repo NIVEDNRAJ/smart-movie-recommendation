@@ -26,4 +26,4 @@ data/*.csv
 # Optional: ignore pickle files (uncomment if you don't want them in git)
 movies.pkl
 similarity.pkl
-app-gemini.pkl
+app-gemini.py
