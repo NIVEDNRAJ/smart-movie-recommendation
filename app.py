@@ -3,6 +3,9 @@ import pickle
 import pandas as pd
 import requests
 from rapidfuzz import process
+from dotenv import load_dotenv
+import os
+
 
 # ==========================================
 # PAGE CONFIGURATION
@@ -464,7 +467,10 @@ def load_data():
 
 movies, similarity = load_data()
 
-API_KEY = "429a6957bbf745a1031873f5f79eedaf"   # ← Your TMDB key
+load_dotenv()
+
+
+API_KEY = os.getenv("API_KEY")   # ← Your TMDB key
 
 def fetch_poster(movie_title):
     """Fetch TMDB poster URL for a given title."""
