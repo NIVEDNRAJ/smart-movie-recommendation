@@ -1,9 +1,3 @@
-Here is a professional, elegantly structured `README.md` file designed to match the premium, cinematic aesthetic of your project. 
-
-You can save this directly as `README.md` in your project's root directory.
-
-***
-
 ```markdown
 # CINEMATCH | The Curated Archive
 
